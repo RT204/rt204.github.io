@@ -35,6 +35,8 @@ No analytics, visitor assignment, autoplay audio, fake endorsements, placeholder
 
 Use the existing Vite dev server and visit `http://localhost:5173/version-c/`. Production uses the existing build command and GitHub Pages workflow. On Linux, use native Linux dependencies for verification; do not replace the user's Windows `node_modules/` unnecessarily.
 
+The `public-directory-indexes` plugin in `vite.config.ts` serves standalone public pages at directory URLs during development, including `/version-c/` and `/version-c/projects/?project=baler`. Without it, Vite falls back to the React app, which has no matching route and displays a blank page. Restart `npm run dev` after changing the Vite configuration. The explicit `/version-c/index.html` URL also works.
+
 Browser verification covered all filters, card navigation, direct case-study reloads, all gallery image dialogs and keyboard focus restoration, the library and unknown-project state, motion persistence, reduced motion, and résumé printing. Layouts were checked at 320, 390, 768, 1024, and 1440 pixels without horizontal overflow, missing assets, or JavaScript errors.
 
 The revised C design uses an open circular RT monogram instead of the square badge, factual headings and descriptions, expanded project cards on both the homepage and project library, and no navigation links to the Atelier. Styles, scripts, and the mark use `?v=2` to refresh browser caches after this revision.

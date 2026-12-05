@@ -47,6 +47,7 @@
     }));
   }
 
+  const projectImageUrl = file => `../assets/${file}?v=3`;
   const projects = window.engineeringProjects;
   if (document.body.dataset.page === 'projects' && projects) {
     const container = document.querySelector('#case-study');
@@ -55,7 +56,7 @@
     if (!key) {
       container.innerHTML = `<div class="library-heading"><p class="eyebrow">SELECTED WORK / 01 — 04</p><h1>Engineering projects.</h1><p>Design requirements, CAD, fabrication, and results from my internships, robotics team, and personal projects.</p></div><div class="work-grid">${keys.map(id => {
         const project = projects[id];
-        return `<a class="project-card" href="?project=${id}"><div class="project-shot shot-${id === 'robots' ? 'robot' : id}"><img src="../assets/${project.hero}" alt="${safeText(project.heroAlt)}"><span class="shot-index">${project.number} / ${safeText(project.company)}</span><span class="card-arrow" aria-hidden="true">↗</span></div><div class="project-meta"><span>${safeText(project.company)}</span><span>${safeText(project.date)}</span></div><h3>${safeText(project.name)}</h3><span class="card-role">${safeText(project.role)}</span><p>${safeText(project.cardSummary)}</p><ul class="card-details">${project.cardDetails.map(detail => `<li>${safeText(detail)}</li>`).join('')}</ul><div class="project-tags">${project.tools.slice(0,3).map(tool => `<span>${safeText(tool)}</span>`).join('')}</div><span class="card-read">View project <span aria-hidden="true">↗</span></span></a>`;
+        return `<a class="project-card" href="?project=${id}"><div class="project-shot shot-${id === 'robots' ? 'robot' : id}"><img src="${projectImageUrl(project.hero)}" alt="${safeText(project.heroAlt)}"><span class="shot-index">${project.number} / ${safeText(project.company)}</span><span class="card-arrow" aria-hidden="true">↗</span></div><div class="project-meta"><span>${safeText(project.company)}</span><span>${safeText(project.date)}</span></div><h3>${safeText(project.name)}</h3><span class="card-role">${safeText(project.role)}</span><p>${safeText(project.cardSummary)}</p><ul class="card-details">${project.cardDetails.map(detail => `<li>${safeText(detail)}</li>`).join('')}</ul><div class="project-tags">${project.tools.slice(0,3).map(tool => `<span>${safeText(tool)}</span>`).join('')}</div><span class="card-read">View project <span aria-hidden="true">↗</span></span></a>`;
       }).join('')}</div>`;
     } else if (!Object.hasOwn(projects, key)) {
       document.title = 'Project not found — Ray Toma';
@@ -69,10 +70,10 @@
       container.innerHTML = `
         <div class="case-heading"><div><p class="eyebrow">CASE STUDY ${project.number} / ${safeText(project.category).toUpperCase()}</p><h1>${safeText(project.title)}</h1></div><p class="case-deck">${safeText(project.deck)}</p></div>
         <dl class="case-specs"><div><dt>CONTEXT</dt><dd>${safeText(project.company)}</dd></div><div><dt>MY ROLE</dt><dd>${safeText(project.role)}</dd></div><div><dt>WHEN</dt><dd>${safeText(project.date)}</dd></div><div><dt>WHERE</dt><dd>${safeText(project.location)}</dd></div></dl>
-        <div class="case-hero"><div class="case-hero-image${photo ? ' is-photo' : ''}"><img${project.rotate ? ' class="rotate-image"' : ''} src="../assets/${project.hero}" alt="${safeText(project.heroAlt)}"></div><aside class="hero-measure"><p class="eyebrow">THE WORK, AT A GLANCE</p><div><strong>${safeText(project.metric)}</strong><p>${safeText(project.metricLabel)}</p></div><div class="project-tags">${project.tools.map(tool => `<span>${safeText(tool)}</span>`).join('')}</div></aside></div>
+        <div class="case-hero"><div class="case-hero-image${photo ? ' is-photo' : ''}"><img${project.rotate ? ' class="rotate-image"' : ''} src="${projectImageUrl(project.hero)}" alt="${safeText(project.heroAlt)}"></div><aside class="hero-measure"><p class="eyebrow">THE WORK, AT A GLANCE</p><div><strong>${safeText(project.metric)}</strong><p>${safeText(project.metricLabel)}</p></div><div class="project-tags">${project.tools.map(tool => `<span>${safeText(tool)}</span>`).join('')}</div></aside></div>
         <div class="case-narrative"><section><p class="eyebrow">01 / OBJECTIVE</p><h2>Design requirements</h2><p>${safeText(project.summary)}</p></section><section><p class="eyebrow">02 / MY CONTRIBUTION</p><h2>My contribution</h2><p>${safeText(project.contribution)}</p></section></div>
         <section class="case-process" aria-label="Design and fabrication process"><p class="eyebrow">03 / APPROACH</p><div class="process-grid">${project.process.map(([title, description], index) => `<article class="process-step"><span>0${index + 1}</span><h3>${safeText(title)}</h3><p>${safeText(description)}</p></article>`).join('')}</div></section>
-        <div class="case-gallery">${project.gallery.map((image, index) => `<figure><button type="button" data-zoom="${index}"${photo ? ' class="is-photo"' : ''} aria-label="Expand image: ${safeText(image.alt)}"><img${image.rotate ? ' class="rotate-image"' : ''} src="../assets/${image.file}" alt="${safeText(image.alt)}" loading="lazy"><span class="image-expand" aria-hidden="true">⤢</span></button><figcaption>${safeText(image.caption)}</figcaption></figure>`).join('')}</div>
+        <div class="case-gallery">${project.gallery.map((image, index) => `<figure><button type="button" data-zoom="${index}"${photo ? ' class="is-photo"' : ''} aria-label="Expand image: ${safeText(image.alt)}"><img${image.rotate ? ' class="rotate-image"' : ''} src="${projectImageUrl(image.file)}" alt="${safeText(image.alt)}" loading="lazy"><span class="image-expand" aria-hidden="true">⤢</span></button><figcaption>${safeText(image.caption)}</figcaption></figure>`).join('')}</div>
         <section class="case-results"><p class="eyebrow">04 / RESULT</p><h2>Results</h2><p>${safeText(project.result)}</p><div class="result-metrics">${project.evidence.map(([value, label]) => `<div><strong>${safeText(value)}</strong><span>${safeText(label)}</span></div>`).join('')}</div></section>
         <a class="case-next" href="?project=${next}"><div><p class="eyebrow">NEXT CASE STUDY / ${projects[next].number}</p><h3>${safeText(projects[next].name)}</h3></div><span class="next-arrow" aria-hidden="true">↗</span></a>`;
 
@@ -80,7 +81,7 @@
       document.querySelectorAll('[data-zoom]').forEach(button => button.addEventListener('click', () => {
         const image = project.gallery[Number(button.dataset.zoom)];
         const target = dialog.querySelector('img');
-        target.src = `../assets/${image.file}`;
+        target.src = projectImageUrl(image.file);
         target.alt = image.alt;
         target.classList.toggle('rotate-image', !!image.rotate);
         dialog.querySelector('p').textContent = image.caption;

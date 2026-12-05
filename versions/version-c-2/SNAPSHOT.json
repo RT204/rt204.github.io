@@ -1,0 +1,83 @@
+{
+  "version": "C.2",
+  "saved_date": "2026-11-14",
+  "timezone": "America/New_York",
+  "source_commit": "c0f1f8c9490e93ba8eb4ede52630e38c8ba4ff82",
+  "source_directory": "public/version-c",
+  "live_url_at_save": "https://rt204.github.io/version-c/",
+  "note": "Frozen local snapshot. Internal directory links use explicit index.html filenames for direct file browsing. Optional Google Fonts require internet; system fonts work offline.",
+  "files": {
+    "README.md": {
+      "source_sha256": "4a67a339e1f89fb8e049085d87032fd1ab4e7a1b6561f9dea006972ded8a1dbd",
+      "saved_sha256": "4a67a339e1f89fb8e049085d87032fd1ab4e7a1b6561f9dea006972ded8a1dbd"
+    },
+    "assets/baler-closeup.jpg": {
+      "source_sha256": "cdcb07b319c1dec3795f641c5411f4c6d3f1b9c65dd3c0fc885733e2bb8d80ea",
+      "saved_sha256": "cdcb07b319c1dec3795f641c5411f4c6d3f1b9c65dd3c0fc885733e2bb8d80ea"
+    },
+    "assets/baler-full.jpg": {
+      "source_sha256": "0efcb8e46bf9dfbc08b84a96d7a0f9555fa009d3bc64d694e3f1a7d8bf9840a6",
+      "saved_sha256": "0efcb8e46bf9dfbc08b84a96d7a0f9555fa009d3bc64d694e3f1a7d8bf9840a6"
+    },
+    "assets/mark.svg": {
+      "source_sha256": "10c792a152528596b0ff80ad68efeb46a675b80df704fe75d7e1e140494ddd29",
+      "saved_sha256": "10c792a152528596b0ff80ad68efeb46a675b80df704fe75d7e1e140494ddd29"
+    },
+    "assets/miku.webp": {
+      "source_sha256": "5cba030ee1b74f090661b8c50ec5ec3ed29e97aeb119865d0f3011c130698329",
+      "saved_sha256": "5cba030ee1b74f090661b8c50ec5ec3ed29e97aeb119865d0f3011c130698329"
+    },
+    "assets/robot-blade.jpg": {
+      "source_sha256": "4aaa963e1c1678baff992fe6d56d93467a9d6e426ef78e3c84e96e03f2f59583",
+      "saved_sha256": "4aaa963e1c1678baff992fe6d56d93467a9d6e426ef78e3c84e96e03f2f59583"
+    },
+    "assets/robot-chassis.jpg": {
+      "source_sha256": "d287534306d67540990a1778537710863ad2a607b529cdada7ee50e44e14032d",
+      "saved_sha256": "d287534306d67540990a1778537710863ad2a607b529cdada7ee50e44e14032d"
+    },
+    "assets/robot-layout.jpg": {
+      "source_sha256": "dd9b90097507a782cd5df9ec0fddc2bf770bc820a275cf0d69c882b56c37d0ce",
+      "saved_sha256": "dd9b90097507a782cd5df9ec0fddc2bf770bc820a275cf0d69c882b56c37d0ce"
+    },
+    "assets/sdvx-interior.jpg": {
+      "source_sha256": "439b6fd4b1439e8a575e2e4fef0f723928ea41cca83a35b2ce592806ad7b45b0",
+      "saved_sha256": "439b6fd4b1439e8a575e2e4fef0f723928ea41cca83a35b2ce592806ad7b45b0"
+    },
+    "assets/sdvx-top.jpg": {
+      "source_sha256": "16f55e5213cabfb21a42f520f9d531ca382ce4ccd80ea9f3f2ae2bd3bdf07dfa",
+      "saved_sha256": "16f55e5213cabfb21a42f520f9d531ca382ce4ccd80ea9f3f2ae2bd3bdf07dfa"
+    },
+    "assets/sensor-cad.jpg": {
+      "source_sha256": "6213c5a590599febf889e1be7452cc76efbbbbd4db03f229e68c549beb154fd2",
+      "saved_sha256": "6213c5a590599febf889e1be7452cc76efbbbbd4db03f229e68c549beb154fd2"
+    },
+    "assets/sensor-drawing.jpg": {
+      "source_sha256": "487b9496bd7d718e58f222c218d24b60b1dd0e6af0b32f660bc8abc15a40e1d6",
+      "saved_sha256": "487b9496bd7d718e58f222c218d24b60b1dd0e6af0b32f660bc8abc15a40e1d6"
+    },
+    "data.js": {
+      "source_sha256": "321a2a71ba49da48329900d67ac38d2e8a9fe6a21b7322eb748904827d2fb973",
+      "saved_sha256": "321a2a71ba49da48329900d67ac38d2e8a9fe6a21b7322eb748904827d2fb973"
+    },
+    "index.html": {
+      "source_sha256": "6f9d78e0e7fcb72e5f121c0b4d24b7d1b120a4b07a26c287843df00f40c7e988",
+      "saved_sha256": "1937bd66c9f84b58abe90a2e258ed54b8d55ca18324c40de219178d711952596"
+    },
+    "projects/index.html": {
+      "source_sha256": "245898fca5b71758286ff1734418a34b9ce664aefce43815d50549b9a3e0663c",
+      "saved_sha256": "2613425a6391173e9241e3a551423f270966520945c164bef61c6feb33e08ae6"
+    },
+    "resume.html": {
+      "source_sha256": "32808a9445cff0114d46bb43a5bc827e1c8dfe05df3213f417181de54f7ae7f2",
+      "saved_sha256": "5c964e47da1f939f2af30ec900fcacaa6add5e9cd84567f2112815b734bdb235"
+    },
+    "studio.css": {
+      "source_sha256": "1509f93bdd29e77c6496c1d97977137118a700eb03764a0c8c10f5dbb3beb401",
+      "saved_sha256": "1509f93bdd29e77c6496c1d97977137118a700eb03764a0c8c10f5dbb3beb401"
+    },
+    "studio.js": {
+      "source_sha256": "e7a12b756b4c0c7371e17294e4224a55ec0294e22c43c8fe18a5682cdc7f66d6",
+      "saved_sha256": "d36a7041b85b52247b243f4e1a3f218e1b952460d61aaea4c1c87be273ef3b83"
+    }
+  }
+}
